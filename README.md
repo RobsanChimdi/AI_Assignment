@@ -98,9 +98,3 @@ The SARSA agent learns a **safe but longer path** to the goal, avoiding the clif
 
 This implementation demonstrates that SARSA is a stable and effective on-policy reinforcement learning algorithm. Its conservative behavior makes it suitable for safety-critical applications. The project provides a solid foundation for understanding more advanced reinforcement learning methods.
 
----
-
-## 9. How to Run
-
-```bash
-python sarsa_cliff_walking.py
